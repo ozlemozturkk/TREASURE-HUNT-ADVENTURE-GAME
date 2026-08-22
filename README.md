@@ -68,10 +68,7 @@ One of the main technical parts of the project was integrating game mechanics wi
 
 It was also a useful experience in organizing multiple game states such as player movement, scoring, level transitions, and user interaction.
 
----
 
-### 👩‍💻 Author
 
-**Özlem Öztürk**
-Computer Engineering Student
+
 
